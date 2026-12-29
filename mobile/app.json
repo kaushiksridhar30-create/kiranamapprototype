@@ -18,6 +18,11 @@
     ],
     "plugins": [
       "expo-asset"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "1e06acef-fd9f-4009-a5be-a05ecd8d4493"
+      }
+    }
   }
 }
